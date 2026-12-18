@@ -25,6 +25,9 @@
 *   [Minecraft 插件百科](https://mineplugin.org/) - 一个中文MC插件百科网站
 *   [Minecraft Parkour Wiki](https://www.mcpk.wiki/wiki/Main_Page/zh) - 记录MC跑酷知识以及玩家运动机制的 wiki
 *   [笨蛋 MC 开服教程](https://nitwikit.8aka.org/) - MC开服教程
+*   [香草图书馆](https://vanillalibrary.mcfpp.top/) - 数据包与资源包开发教程
+*   [CryChicDoc](https://docs.variedmc.cc/) - KubeJS与整合包开发教程
+*   [GTMC](https://www.techmc.wiki/) - 一个深入的MC红石教程
 
 ## 基岩版开发文档
 *   [MC基岩版开发Wiki](https://wiki.mcbe-dev.net/)
@@ -54,10 +57,13 @@
 *   [MSkins](https://mskins.net/) - 一个英文的MC皮肤资源网站
 *   [Minecraft Schematics](https://www.minecraft-schematics.com/) - 一个英文的MC投影资源网站
 *   [Minecraft Sounds](https://o.xbottle.top/mcsounds/) - 一个国内MC音效下载网站
+*   [MC Assets](https://mcasset.cloud/') - 快速获取或浏览MC资源
+*   [VM汉化组](https://www.vmct.top/) - 提供优质的MC地图与整合包汉化
+*   [联壁计划](https://barrierslink.cn/) - 提供MC地图汉化
 
 ## 服务器门户
-*   [MCJPG组织](https://mcjpg.org) - MCJPG组织官网
-*   [MSCPO](https://mscpo.top/) - 一个服务器集体宣传组织
+*   [MCJPG找服网](https://nav.mcjpg.org) - 社区精选成员服
+*   [MSCPO](https://www.mscpo.com/) - 一个服务器集体宣传组织
 *   [Minecraft Servers](https://minecraftservers.org/) - 国外比较著名的服务器资源网站
 *   [Minecraft Multiplayer](https://minecraft-mp.com/) - 国外比较著名的服务器资源网站
 *   [我的世界找服网](https://www.mczfw.cn/) - 一个国内的服务器资源网站
@@ -99,7 +105,11 @@
 *   [HMCL](https://hmcl.huangyuhui.net/) - 经典老牌启动器,跨平台
 *   [PCL2](https://afdian.com/p/0164034c016c11ebafcb52540025c377) - 新兴启动器,适于新手
 *   [BakaXL](https://www.bakaxl.com/) - 国产二次元启动器.界面美观
+*   [LauncherX](https://corona.studio/lx/) - 新兴国产启动器
+*   [SJMC Launcher](https://mc.sjtu.cn/sjmcl/) - 由上海交大MC社团开发的国产启动器
 *   [MultiMC](https://multimc.org/) - 国外老牌启动器,支持中文
+*   [Prism Launcher](https://prismlauncher.org/) - 老牌启动器
+*   [XMCL](https://xmcl.app/) - 新兴的开源启动器
 *   [中国版启动器](https://mc.163.com/) - 中国版官网
 *   [Lunar Client](https://www.lunarclient.com/) - 热门PVP客户端
 *   [Badlion Client](https://client.badlion.net/zh-CN) - 热门PVP客户端
