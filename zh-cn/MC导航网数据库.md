@@ -81,6 +81,7 @@
 *   [Reden](https://redenmc.com/) - 世吞等投影文件在线生成
 *   [MapartCraft](https://rebane2001.com/mapartcraft/zh-Hans) - MC像素画生成器,支持投影
 *   [Minecraft PFP](https://www.minecraftpfp.com/) - 根据正版账号皮肤生成头像
+*   [MCCAG](https://www.mccag.cn/) - 生成各种样式的 MC 可爱头像！
 *   [GAMEGEEKS](https://www.gamergeeks.net/) - 网页MC指令生成
 *   [Nova Skin](https://minecraft.novaskin.me/) - 网页MC皮肤站,可以制作、上传皮肤和下载皮肤的壁纸
 *   [MC-3D皮肤预览](https://skin.endyun.ltd/) - MC皮肤查询、3D预览
